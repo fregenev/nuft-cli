@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+src/nuft/__init__.py
+src/nuft/hash_tool.py
+src/nuft_cli.egg-info/PKG-INFO
+src/nuft_cli.egg-info/SOURCES.txt
+src/nuft_cli.egg-info/dependency_links.txt
+src/nuft_cli.egg-info/entry_points.txt
+src/nuft_cli.egg-info/top_level.txt

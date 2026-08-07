@@ -1,0 +1,2 @@
+[console_scripts]
+nuft = nuft.hash_tool:main
